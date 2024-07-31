@@ -100,4 +100,4 @@ In addition to all the possible condition strings you can intuit or copy straigh
 - `"RemoteExplosive`" - Croupier will tag the method if it is Explosive and the kill type is Loud or Loud Remote.
 - `"ImpactExplosive"` - Croupier will tag the method if it is Explosive and the kill type is Impact.
 
-* which kill methods are considered are viable to do remotely is taken from the [F7SC Roulette Rivals rules](https://docs.f7sc.com/en/roulette-rivals/gameplay-specific-rules) and is not configurable at the time of writing.
+\* which kill methods are considered are viable to do remotely is taken from the [F7SC Roulette Rivals rules](https://docs.f7sc.com/en/roulette-rivals/gameplay-specific-rules) and is not configurable at the time of writing.
