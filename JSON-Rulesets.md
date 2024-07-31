@@ -1,5 +1,3 @@
-# JSON Rulesets
-
 In order to allow comprehensive configuration of roulette rulesets, as well as the potential for users to create and share their own rulesets, Croupier now has a JSON ruleset format which will be loaded from files present in the `rulesets` subdirectory in Croupier's installation folder, for example you may have the following:
 
 ```
