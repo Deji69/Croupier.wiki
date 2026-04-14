@@ -10,6 +10,16 @@ Croupier also allows generation of different board sizes, from 3x3 to 7x7.
 
 If Croupier is connected to the in-game mod, tiles will automatically have their states managed as actions are performed. You can also click any tile to manually toggle its state.
 
+## Custom Bingo Cards
+
+Like with roulette mode, you can open the edit window to edit a bingo card. This will allow you to change each tile to any of the tile types found within the configurations and valid for the currently selected mission.
+
+<img width="586" height="450" alt="image" src="https://github.com/user-attachments/assets/2bb53c05-04dc-413b-8096-4dd49f4e93e6" />
+
+Some tiles will be configured with default or random counts (e.g. collect N of a kind of item, do an action N times), but you can also configure the exact number using the inputs provided.
+
+Croupier also offers the ability to copy and paste the resulting bingo to share with others. The output of the copy will be in plain text and can also be handwritten if you know what you're doing, then just pasted directly back into Croupier.
+
 ## Goal
 
 Ultimately, the goal is up to you. Croupier has no rules and is just a tool for the generation and live in-game tracking of bingos. Typically, the aim of Hitman bingo is to achieve a complete line in any direction (e.g. 5 tiles in a row for a 5x5 board), either horizontally, vertically or diagonally. You may also wish to try to make the entire board green or can come up with your own rules.
