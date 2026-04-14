@@ -27,3 +27,7 @@ Complication tiles will turn red if you do an action that the task is restrictin
 ## Configuration
 
 Croupier provides full configurability of bingo tiles. Nothing is baked into the app - every tile available in bingo mode is fully produced by configuration. Configuration largely depends on specifying triggers that recognise when certain in-game events have occurred.
+
+In order to figure out the game event information needed to configure a trigger, you can add `debug = true` to the `croupier.ini` file alongside the `Croupier.dll` mod in the `Retail\mods` folder. This will enable a new 'Debug' UI option in the mod. With this enabled, Croupier will print all the event information it captures to the ZHM console, which you can view via the ZHM UI. For even easier debugging, you can use a debug build of the ZHM SDK, which will create an external console window, from which you can copy relevant information to your clipboard.
+
+Overall, this is quite an advanced procedure.
