@@ -2,7 +2,13 @@
 
 Croupier's Bingo mode provides interactive generation and tracking of bingo tiles. A bingo 'tile' is a square on the generated bingo board that can contain either an objective to be completed during the mission or a complication, which is a restriction on how you can play. You can choose which objectives and/or complications to focus on, with the goal of achieving a valid line on the board (5, 6 or 7 tiles in a row/column/diagonal, depending on board size) by the end of the mission.
 
+## Bingo Board
+
 There are 3 types of bingo board generations; Objectives, Complications and Mixed. The Objectives mode will only fill the board with objective tiles, the Complications mode will only fill the board with complication tiles and the mixed mode will use a random mix of both types of tiles.
+
+Croupier also allows generation of different board sizes, from 3x3 to 7x7.
+
+If Croupier is connected to the in-game mod, tiles will automatically have their states managed as actions are performed. You can also click any tile to manually toggle its state.
 
 ## Goal
 
